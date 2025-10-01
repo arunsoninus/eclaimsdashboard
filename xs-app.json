@@ -1,0 +1,71 @@
+{
+	"welcomeFile": "/index.html",
+	"routes": [
+	  {
+		"path": "/resources",
+		"target": {
+		  "type": "service",
+		  "name": "sapui5",
+		  "entryPath": "/resources"
+		},
+		"description": "SAPUI5 Resources"
+	  },
+	  {
+		"path": "/test-resources",
+		"target": {
+		  "type": "service",
+		  "name": "sapui5",
+		  "entryPath": "/test-resources"
+		},
+		"description": "SAPUI5 Resources"
+	  },
+	  {
+		"path": "/webapp/resources",
+		"target": {
+		  "type": "service",
+		  "name": "sapui5",
+		  "entryPath": "/resources"
+		},
+		"description": "SAPUI5 Resources"
+	  },
+	  {
+		"path": "/webapp/test-resources",
+		"target": {
+		  "type": "service",
+		  "name": "sapui5",
+		  "entryPath": "/test-resources"
+		},
+		"description": "SAPUI5 Test Resources"
+	  },
+	  
+	 {
+		"source": "^/resources/(.*)$",
+		"target": "/resources/$1",
+		"authenticationType": "none",
+		"destination": "ui5"
+	  },
+	  {
+		"source": "^/test-resources/(.*)$",
+		"target": "/test-resources/$1",
+		"authenticationType": "none",
+		"destination": "ui5"
+	  },
+	   {
+		"source": "^/v2/catalog/(.*)$",
+		"destination" : "nusbtputil",
+		"csrfProtection" : false
+	  },
+	  {
+		"source": "^/eclaims/(.*)$",
+		"destination" : "nusbtpeclaim",
+		"csrfProtection" : false
+	  },
+	  {
+		"source": "^(.*)$",
+		"target": "$1",
+		"service": "html5-apps-repo-rt",
+		"authenticationType": "xsuaa"
+	  }
+	],
+	"sendWelcomeFileRedirect": true
+  }

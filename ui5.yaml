@@ -1,0 +1,37 @@
+specVersion: "3.1"
+metadata:
+  name: nus.edu.eclaims.dashboard
+type: application
+server:
+  customMiddleware:
+    - name: fiori-tools-proxy
+      afterMiddleware: compression
+      configuration:
+        ignoreCertError: false
+        backend:
+          - path: /eclaims
+            url: https://national-university-of-singapore-nus-ariba-dev-px55m7l53c18cca4.cfapps.eu10-004.hana.ondemand.com
+            destination: nusbtpeclaim          
+          - path: /util/custom
+            url: https://national-university-of-singapore-nus-ariba-dev-px55m7l576956a4c.cfapps.eu10-004.hana.ondemand.com
+            destination: nusbtputil
+          - path: /v2/util
+            url: https://national-university-of-singapore-nus-ariba-dev-px55m7l576956a4c.cfapps.eu10-004.hana.ondemand.com
+            destination: nusbtputil
+        ui5:
+          path:
+            - /resources
+            - /test-resources
+          url: https://ui5.sap.com
+          version: 1.120.26
+    - name: fiori-tools-appreload
+      afterMiddleware: compression
+      configuration:
+        port: 35729
+        path: webapp
+        delay: 300
+    - name: fiori-tools-preview
+      afterMiddleware: fiori-tools-appreload
+      configuration:
+        component: nus.edu.eclaims.dashboard
+        ui5Theme: sap_fiori_3

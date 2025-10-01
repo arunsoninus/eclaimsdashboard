@@ -1,0 +1,220 @@
+<mvc:View controllerName="nus.edu.eclaims.dashboard.controller.Overview" xmlns:mvc="sap.ui.core.mvc" displayBlock="true" xmlns="sap.m"
+	xmlns:f="sap.f" xmlns:core="sap.ui.core" xmlns:card="sap.f.cards" xmlns:w="sap.ui.integration.widgets" xmlns:cssgrid="sap.ui.layout.cssgrid">
+	<Shell id="shell" appWidthLimited="false">
+		<App id="app">
+			<pages class="pageBackground">
+				<Page id="page" title="{i18n>title}" class="pageBackground" showHeader="false">
+					<content>
+						<!--<Image src="https://www.shutterstock.com/image-vector/2023-chinese-new-year-rabbit-600w-2172444471.jpg" width="100%" height="30%"/>-->
+						<f:GridContainer class="sapUiTinyMarginBegin" snapToRow="true">
+							<f:layout>
+								<f:GridContainerSettings columnSize="5rem" gap="1rem"/>
+							</f:layout>
+							<f:layoutS>
+								<f:GridContainerSettings rowSize="4.5rem" columnSize="4.5rem" gap="0.5rem"/>
+							</f:layoutS>
+							<w:Card id="userProfile" visible="{CardModel>/visible/data}" manifest="{CardModel>/userProfile}" action="onPressUserProfile">
+								<w:layoutData>
+									<f:GridContainerItemLayoutData columns="5"/>
+								</w:layoutData>
+							</w:Card>
+							<f:Card visible="{CardModel>/visible/claimAssistantRequestOverview}">
+								<f:header>
+									<card:Header title="{CardModel>/claimAssistantRequestOverview/sap.card/header/title}"
+										subtitle="{CardModel>/claimAssistantRequestOverview/sap.card/header/subTitle}"/>
+								</f:header>
+								<f:content>
+									<List showSeparators="None" items="{ path: 'CardModel>/claimAssistantRequestOverview/sap.card/content/data/json' }">
+										<CustomListItem>
+											<FlexBox class="sapUiTinyMargin" alignItems="Start" justifyContent="SpaceBetween">
+												<Link class="sapUiContentPadding sapUiTinyMarginBegin" text="{CardModel>name}" press="onPressCARequestLink"/>
+												<Text class="sapUiTinyMarginEnd" text="{CardModel>info}"/>
+											</FlexBox>
+										</CustomListItem>
+									</List>
+								</f:content>
+								<f:layoutData>
+									<f:GridContainerItemLayoutData rows="4" columns="4"/>
+								</f:layoutData>
+							</f:Card>
+								<f:Card visible="{CardModel>/visible/claimRequestOverview}">
+								<f:header>
+									<card:Header title="{CardModel>/claimRequestOverview/sap.card/header/title}"
+										subtitle="{CardModel>/claimRequestOverview/sap.card/header/subTitle}"/>
+								</f:header>
+								<f:content>
+									<List showSeparators="None" items="{ path: 'CardModel>/claimRequestOverview/sap.card/content/data/json' }">
+										<CustomListItem>
+											<FlexBox class="sapUiTinyMargin" alignItems="Start" justifyContent="SpaceBetween">
+												<Link class="sapUiContentPadding sapUiTinyMarginBegin" text="{CardModel>name}" press="onPressClaimantRequestLink"/>
+												<Text class="sapUiTinyMarginEnd" text="{CardModel>info}"/>
+											</FlexBox>
+										</CustomListItem>
+									</List>
+								</f:content>
+								<f:layoutData>
+									<f:GridContainerItemLayoutData rows="4" columns="4"/>
+								</f:layoutData>
+							</f:Card>
+							<f:Card visible="{CardModel>/visible/taxBenRequestOverview}">
+								<f:header>
+									<card:Header title="{CardModel>/taxBenRequestOverview/sap.card/header/title}"
+										subtitle="{CardModel>/taxBenRequestOverview/sap.card/header/subTitle}"/>
+								</f:header>
+								<f:content>
+									<List showSeparators="None" items="{ path: 'CardModel>/taxBenRequestOverview/sap.card/content/data/json' }">
+										<CustomListItem>
+											<FlexBox class="sapUiTinyMargin" alignItems="Start" justifyContent="SpaceBetween">
+												<Link class="sapUiContentPadding sapUiTinyMarginBegin" text="{CardModel>name}" press="onPressTaxBenRequestLink"/>
+												<Text class="sapUiTinyMarginEnd" text="{CardModel>info}"/>
+											</FlexBox>
+										</CustomListItem>
+									</List>
+								</f:content>
+								<f:layoutData>
+									<f:GridContainerItemLayoutData rows="4" columns="4"/>
+								</f:layoutData>
+							</f:Card>
+							<f:Card visible="{CardModel>/visible/taskInboxCount}">
+								<f:header>
+									<card:Header title="{CardModel>/taskInboxOverview/sap.card/header/title}" subtitle="{CardModel>/taskInboxOverview/sap.card/header/subTitle}"/>
+								</f:header>
+								<f:content>
+									<List showSeparators="None" items="{ path: 'CardModel>/taskInboxOverview/sap.card/content/data/json' }">
+										<CustomListItem>
+											<FlexBox class="sapUiTinyMargin" alignItems="Start" justifyContent="SpaceBetween">
+												<Link class="sapUiContentPadding sapUiTinyMarginBegin" text="{CardModel>name}" press="onPressTaskInboxLink"/>
+												<Text class="sapUiTinyMarginEnd" text="{CardModel>info}"/>
+											</FlexBox>
+										</CustomListItem>
+									</List>
+								</f:content>
+								<f:layoutData>
+									<f:GridContainerItemLayoutData rows="4" columns="4"/>
+								</f:layoutData>
+							</f:Card>
+							
+							<f:Card visible="{CardModel>/visible/quickLinks}">
+								<f:header>
+									<card:Header title="{CardModel>/quickLinks/sap.card/header/title}" subtitle="{CardModel>/quickLinks/sap.card/header/subTitle}"/>
+								</f:header>
+								<f:content>
+									<List showSeparators="None" items="{ path: 'CardModel>/quickLinks/sap.card/content/data/json' }">
+										<CustomListItem>
+											<FlexBox class="sapUiTinyMargin" alignItems="Start" justifyContent="SpaceBetween">
+												<HBox>
+													<VBox>
+														<core:Icon src="{CardModel>icon}" class="sapUiTinyMarginEnd" size="1rem"/>
+													</VBox>
+													<VBox>
+														<Link class="sapUiContentPadding sapUiTinyMarginBegin" text="{CardModel>name}" press="onPressQuicklinks"/>
+													</VBox>
+												</HBox>
+												<Text class="sapUiTinyMarginEnd" text="{CardModel>info}"/>
+											</FlexBox>
+										</CustomListItem>
+									</List>
+								</f:content>
+								<f:layoutData>
+									<f:GridContainerItemLayoutData columns="4"/>
+								</f:layoutData>
+							</f:Card>
+							<f:Card visible="{CardModel>/visible/usefullLinks}">
+								<f:header>
+									<card:Header title="{CardModel>/usefullLinks/sap.card/header/title}" subtitle="{CardModel>/usefullLinks/sap.card/header/subTitle}"/>
+								</f:header>
+								<f:content>
+									<List showSeparators="None" items="{ path: 'CardModel>/usefullLinks/sap.card/content/data/json' }">
+										<CustomListItem>
+											<FlexBox class="sapUiTinyMargin" alignItems="Start" justifyContent="SpaceBetween">
+												<Link class="sapUiContentPadding sapUiTinyMarginBegin" tooltip="{CardModel>hyperLink}" text="{CardModel>name}" press="onPressUseFulLinks"/>
+												<!--<Text class="sapUiTinyMarginEnd" text="{CardModel>info}"/>-->
+											</FlexBox>
+										</CustomListItem>
+									</List>
+								</f:content>
+								<f:layoutData>
+									<f:GridContainerItemLayoutData columns="4"/>
+								</f:layoutData>
+							</f:Card>
+							<w:Card id="elligibleEclaims" visible="{CardModel>/visible/elligibleEclaims}" manifest="{CardModel>/elligibleEclaims}" action="">
+								<w:layoutData>
+									<f:GridContainerItemLayoutData columns="6"/>
+								</w:layoutData>
+							</w:Card>
+							<f:Card id="delegatedTask" visible="{CardModel>/visible/delegationDetailsDto}">
+								<f:content>
+									<ScrollContainer>
+										<Table growing="true" growingThreshold="10" items="{CardModel>/delegationDetails}">
+											<headerToolbar>
+												<OverflowToolbar id="otbSubheader">
+													<Title text="List of Delegations" level="H2"/>
+													<ToolbarSpacer/>
+												</OverflowToolbar>
+											</headerToolbar>
+											<columns>
+												<Column>
+													<Text text="Delegated To Staff"/>
+												</Column>
+												<Column minScreenWidth="Tablet" demandPopin="true">
+													<Text text="Delegate For Staff"/>
+												</Column>
+												<Column minScreenWidth="Tablet" demandPopin="true">
+													<Text text="Process Type"/>
+												</Column>
+												<Column minScreenWidth="Tablet" demandPopin="true">
+													<Text text="Valid From"/>
+												</Column>
+												<Column minScreenWidth="Tablet" demandPopin="true">
+													<Text text="Valid To"/>
+												</Column>
+												<!--<Column minScreenWidth="Tablet" demandPopin="true" hAlign="Center">-->
+												<!--	<Text text="Action"/>-->
+												<!--</Column>-->
+											</columns>
+											<items>
+												<ColumnListItem vAlign="Middle">
+													<cells>
+														<VBox>
+															<Text text="{CardModel>DELEGATED_TO_NAME}"/>
+															<Text text="{CardModel>DELEGATED_TO} ({CardModel>DELEGATED_TO_NID})"/>
+														</VBox>
+														<VBox>
+							<Text text="{CardModel>DELEGATED_FROM_NAME}"/>
+							<Text text="{CardModel>DELEGATED_FROM} ({CardModel>DELEGATED_FROM_NID})"/>
+						</VBox>
+						<Text text="{CardModel>PROCESS_TYPE_DESC}"/>
+						<Text
+							text="{ path: 'CardModel>VALID_FROM', type: 'sap.ui.model.type.Date', formatOptions: { source: { pattern: 'yyyy-MM-ddTHH:mm:ss.000+00:00' }, pattern: 'dd.MM.yyyy' } }"/>
+						<Text
+							text="{ path: 'CardModel>VALID_TO', type: 'sap.ui.model.type.Date', formatOptions: { source: { pattern: 'yyyy-MM-ddTHH:mm:ss.000+00:00' }, pattern: 'dd.MM.yyyy' } }"/>
+														<!--<ObjectIdentifier title="{CardModel>DELEGATED_FROM}" text="{CardModel>DELEGATED_FROM_NID}"/>-->
+														<!--<ObjectIdentifier title="{CardModel>PROCESS_TYPE}" text="{CardModel>process_TYPE_DESC}"/>-->
+														<!--<Text text="{CardModel>process_TYPE_DESC}"/>-->
+														<!--<Text-->
+														<!--	text="{ path: 'CardModel>VALID_FROM', type: 'sap.ui.model.type.Date', formatOptions: { source: { pattern: 'yyyy-MM-ddTHH:mm:ss.000+00:00' }, pattern: 'yyyy-MM-dd' } }"/>-->
+														<!--<Text-->
+														<!--	text="{ path: 'CardModel>VALID_TO', type: 'sap.ui.model.type.Date', formatOptions: { source: { pattern: 'yyyy-MM-ddTHH:mm:ss.000+00:00' }, pattern: 'yyyy-MM-dd' } }"/>-->
+														<!--<HBox>-->
+														<!--	<core:Icon src="sap-icon://reset" class="sapUiSmallMarginBegin" press="handleResponsivePopoverPress" tooltip="Delimit"-->
+														<!--		visible="{= ${CardModel>delimit_BTN_REQ} === 'Y'}"/>-->
+														<!--	<core:Icon src="sap-icon://delete" class="sapUiSmallMarginBegin" press="handleDeleteDelegationTask" tooltip="Delete"-->
+														<!--		visible="{= ${CardModel>IS_DELETE} === 'Y'}"/>-->
+														<!--</HBox>-->
+													</cells>
+												</ColumnListItem>
+											</items>
+										</Table>
+									</ScrollContainer>
+								</f:content>
+								<f:layoutData>
+									<f:GridContainerItemLayoutData columns="5"/>
+								</f:layoutData>
+							</f:Card>
+						</f:GridContainer>
+					</content>
+				</Page>
+			</pages>
+		</App>
+	</Shell>
+</mvc:View>

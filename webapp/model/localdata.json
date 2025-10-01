@@ -1,0 +1,277 @@
+
+
+
+{
+	"results": [{
+		"name": "User Id",
+		"icon": "./test-resources/sap/ui/integration/demokit/sample/CardsLayout/images/Case1.png",
+		"description": "VPP/SF",
+		"info": "3212 / 2016",
+		"infoState": "Error"
+	}],
+	"res": {
+		"noRecordExistsInSF": [{
+			"VPP": {
+				"userId": "10008556",
+				"companyId": "VCAG",
+				"positionId": "101222"
+			},
+			"SF": {}
+		}]
+	},
+	"resultHeadCount": [{
+		"name": "Total Requests",
+		"info": 30,
+		"url": false
+	}, {
+		"name": "Draft Request",
+		"info": 12,
+		"url": false
+	}, {
+		"name": "Approver Pending Request",
+		"info": 15,
+		"url": true
+	}, {
+		"name": "Rejected Request",
+		"info": 3,
+		"url": true
+	}],
+	"resultTimesheetAbsHeader": [{
+		"name": "My Inbox",
+		"info": "",
+		"url": true,
+		"icon": "sap-icon://timesheet"
+	}, {
+		"name": "Claim Request",
+		"info": "",
+		"url": true,
+		"icon": "sap-icon://legend"
+	},{
+		"name": "PTT Detailed Report",
+		"info": "",
+		"url": true,
+		"icon": "sap-icon://timesheet"
+	}, {
+		"name": "Consolidated Report",
+		"info": "",
+		"url": true,
+		"icon": "sap-icon://legend"
+	}, {
+		"name": "Workflow Report",
+		"info": "",
+		"url": true,
+		"icon": "sap-icon://legend"
+	}, {
+		"name": "Approver Matrix",
+		"info": "",
+		"url": true,
+		"icon": "sap-icon://legend"
+	}],
+	"comparisionDataRefreshedOn": "2022-11-27 23:00:44.8750000",
+	"status": 1,
+	"resultObjectCard": {
+		"firstName": "Donna",
+		"lastName": "Moore",
+		"position": "Sales Executive",
+		"phone": "+1 202 555 5555",
+		"email": "my@mymail.com",
+		"phoneTooltip": "Make a call",
+		"emailTooltip": "Write an e-mail",
+		"agendaTooltip": "Open a calendar",
+		"photo": "./DonnaMoore.png",
+		"agendaUrl": "/agenda",
+		"manager": {
+			"firstName": "Alain",
+			"lastName": "Chevalier",
+			"photo": "./AlainChevalier.png"
+		},
+		"company": {
+			"name": "Robert Brown Entertainment",
+			"address": "481 West Street, Anytown OH 45066, USA",
+			"email": "mail@mycompany.com",
+			"emailTooltip": "Write an e-mail",
+			"websiteTooltip": "Visit website",
+			"emailSubject": "Subject",
+			"website": "www.company_a.example.com",
+			"url": "https://www.company_a.example.com"
+		}
+	},
+	"resultCalendar": {
+		"item": [{
+			"start": "2020-09-18T09:00",
+			"end": "2020-09-18T10:00",
+			"title": "Payment reminder",
+			"icon": "sap-icon://desktop-mobile",
+			"type": "Type06",
+			"url": "http://sap.com"
+		}, {
+			"start": "2020-09-18T17:00",
+			"end": "2020-09-18T17:30",
+			"title": "Private appointment",
+			"icon": "sap-icon://desktop-mobile",
+			"type": "Type07"
+		}, {
+			"start": "2020-09-18T12:00",
+			"end": "2020-09-18T13:00",
+			"title": "Lunch",
+			"text": "working",
+			"icon": "sap-icon://desktop-mobile",
+			"type": "Type03",
+			"url": "http://sap.com"
+		}, {
+			"start": "2020-09-16T08:30",
+			"end": "2020-09-18T17:30",
+			"title": "Workshop",
+			"text": "Out of office",
+			"icon": "sap-icon://sap-ui5",
+			"type": "Type07"
+		}, {
+			"start": "2020-09-18T14:00",
+			"end": "2020-09-18T16:30",
+			"title": "Discussion with clients",
+			"text": "working",
+			"icon": "sap-icon://desktop-mobile",
+			"url": "http://sap.com"
+		}, {
+			"start": "2020-09-18T01:00",
+			"end": "2020-09-18T02:00",
+			"title": "Team meeting",
+			"text": "online meeting",
+			"icon": "sap-icon://sap-ui5",
+			"type": "Type04"
+		}, {
+			"start": "2020-09-18T04:00",
+			"end": "2020-09-18T06:30",
+			"title": "Discussion with clients",
+			"text": "working",
+			"icon": "sap-icon://desktop-mobile",
+			"url": "http://sap.com"
+		}, {
+			"start": "2020-09-18T01:00",
+			"end": "2020-09-18T02:00",
+			"title": "Team meeting",
+			"text": "online meeting",
+			"icon": "sap-icon://sap-ui5",
+			"type": "Type04"
+		}],
+		"specialDate": [{
+			"start": "2020-09-13",
+			"end": "2020-09-14",
+			"type": "Type08"
+		}, {
+			"start": "2020-09-24",
+			"end": "2020-09-24",
+			"type": "Type13"
+		}],
+		"legendItem": [{
+			"category": "calendar",
+			"text": "Team building",
+			"type": "Type08"
+		}, {
+			"category": "calendar",
+			"text": "Public holiday",
+			"type": "Type13"
+		}, {
+			"category": "appointment",
+			"text": "Reminder",
+			"type": "Type06"
+		}, {
+			"category": "appointment",
+			"text": "Private appointment",
+			"type": "Type07"
+		}, {
+			"category": "appointment",
+			"text": "Out of office",
+			"type": "Type03"
+		}, {
+			"category": "appointment",
+			"text": "Collaboration with other team members",
+			"type": "Type07"
+		}]
+	},
+	"uluBasedRequest":[
+	{
+		"Week": "CW14",
+		"Revenue": 431000.22,
+		"Cost": 230000.00,
+		"Cost1": 24800.63,
+		"Cost2": 205199.37,
+		"Cost3": 199999.37,
+		"Target": 500000.00,
+		"Budget": 210000.00
+	},
+	{
+		"Week": "CW15",
+		"Revenue": 494000.30,
+		"Cost": 238000.00,
+		"Cost1": 99200.39,
+		"Cost2": 138799.61,
+		"Cost3": 200199.37,
+		"Target": 500000.00,
+		"Budget": 224000.00
+	},
+	{
+		"Week": "CW16",
+		"Revenue": 491000.17,
+		"Cost": 221000.00,
+		"Cost1": 70200.54,
+		"Cost2": 150799.46,
+		"Cost3": 80799.46,
+		"Target": 500000.00,
+		"Budget": 238000.00
+	},
+	{
+		"Week": "CW17",
+		"Revenue": 536000.34,
+		"Cost": 280000.00,
+		"Cost1": 158800.73,
+		"Cost2": 121199.27,
+		"Cost3": 108800.46,
+		"Target": 500000.00,
+		"Budget": 252000.00
+	},
+	{
+		"Week": "CW18",
+		"Revenue": 675000.00,
+		"Cost": 230000.00,
+		"Cost1": 140000.91,
+		"Cost2": 89999.09,
+		"Cost3": 100099.09,
+		"Target": 600000.00,
+		"Budget": 266000.00
+	},
+	{
+		"Week": "CW19",
+		"Revenue": 680000.00,
+		"Cost": 250000.00,
+		"Cost1": 172800.15,
+		"Cost2": 77199.85,
+		"Cost3": 57199.85,
+		"Target": 600000.00,
+		"Budget": 280000.00
+	},
+	{
+		"Week": "CW20",
+		"Revenue": 659000.14,
+		"Cost": 325000.00,
+		"Cost1": 237200.74,
+		"Cost2": 87799.26,
+		"Cost3": 187799.26,
+		"Target": 600000.00,
+		"Budget": 294000.00
+	}
+],
+	"eclaimApplicationList" : [{
+		"value" : 1,
+		"title": "Requestor Form"
+	},{
+		"value" : 2,
+		"title": "Task Inbox"
+	},{
+		"value" : 3,
+		"title": "PTT Detailed Report"
+	},{
+		"value" : 4,
+		"title": "Consolidated Report"
+	}]
+}

@@ -1,0 +1,933 @@
+{
+	"visible": {
+		"data": true,
+		"groups": true,
+		"quickLinks": true,
+		"claimRequestOverview": true,
+		"claimAssistantRequestOverview": false,
+		"previousFeedback": true,
+		"uluDetails": true,
+		"fdluDetails": true,
+		"monthlyClaims": true,
+		"resultCalendar": true,
+		"taskInboxCount": false
+	},
+	"delegationDetails" : [],
+	"RefreshedUpon": "",
+	"component": "./componentCard/manifest.json",
+	"claimRequestOverview": {
+		"sap.app": {
+			"id": "sample.CardsLayout.model.list2",
+			"type": "card"
+		},
+		"sap.card": {
+			"type": "List",
+			"header": {
+				"title": "eClaims Request [Claimant]",
+				"subTitle": "Refreshed on : "
+			},
+			"content": {
+				"data": {
+					"json": []
+				},
+				"item": {
+					"title": {
+						"value": "{name}"
+					},
+					"info": {
+						"value": "{info}"
+					},
+					"actions": [{
+						"type": "Navigation",
+						"enabled": "{= ${url}}",
+						"parameters": {
+							"semantic": "{semantic}",
+							"action": "{action}",
+							"startupParameter": "{startupparameters}",
+							"key": "{key}"
+						}
+					}]
+				}
+			}
+		}
+	},
+	"claimAssistantRequestOverview": {
+		"sap.app": {
+			"id": "sample.CardsLayout.model.list2",
+			"type": "card"
+		},
+		"sap.card": {
+			"type": "List",
+			"header": {
+				"title": "eClaims Request [Claim Assistant]",
+				"subTitle": "Refreshed on : "
+			},
+			"content": {
+				"data": {
+					"json": []
+				},
+				"item": {
+					"title": {
+						"value": "{name}"
+					},
+					"info": {
+						"value": "{info}"
+					},
+					"actions": [{
+						"type": "Navigation",
+						"enabled": "{= ${url}}",
+						"parameters": {
+							"semantic": "{semantic}",
+							"action": "{action}",
+							"startupParameter": "{startupparameters}",
+							"key": "{key}"
+						}
+					}]
+				}
+			}
+		}
+	},
+	"taskInboxOverview": {
+		"sap.app": {
+			"id": "sample.CardsLayout.model.list2",
+			"type": "card"
+		},
+		"sap.card": {
+			"type": "List",
+			"header": {
+				"title": "Task Inbox",
+				"subTitle": "Refreshed on : "
+			},
+			"content": {
+				"data": {
+					"json": []
+				},
+				"item": {
+					"title": {
+						"value": "{name}"
+					},
+					"info": {
+						"value": "{info}"
+					},
+					"actions": [{
+						"type": "Navigation",
+						"enabled": "{= ${url}}",
+						"parameters": {
+							"semantic": "{semantic}",
+							"action": "{action}",
+							"startupParameter": "{startupparameters}",
+							"key": "{key}"
+						}
+					}]
+				}
+			}
+		}
+	},
+		"taxBenRequestOverview": {
+		"sap.app": {
+			"id": "sample.CardsLayout.model.list2",
+			"type": "card"
+		},
+		"sap.card": {
+			"type": "List",
+			"header": {
+				"title": "Claim Request [Taxable Benefit]",
+				"subTitle": "Refreshed on : "
+			},
+			"content": {
+				"data": {
+					"json": []
+				},
+				"item": {
+					"title": {
+						"value": "{name}"
+					},
+					"info": {
+						"value": "{info}"
+					},
+					"actions": [{
+						"type": "Navigation",
+						"enabled": "{= ${url}}",
+						"parameters": {
+							"semantic": "{semantic}",
+							"action": "{action}",
+							"startupParameter": "{startupparameters}",
+							"key": "{key}"
+						}
+					}]
+				}
+			}
+		}
+	},
+	"quickLinks": {
+		"sap.app": {
+			"id": "sample.CardsLayout.model.list",
+			"type": "card",
+			"tags": {
+				"keywords": [
+					"Unit",
+					"Formatter",
+					"Card",
+					"Sample"
+				]
+			}
+		},
+		"sap.card": {
+			"type": "List",
+			"header": {
+				"title": "Quick links"
+			},
+			"content": {
+				"data": {
+					"json": [{
+
+					}]
+				},
+				"item": {
+					"title": {
+						"value": "{name}"
+					},
+					"icon": {
+						"src": "{icon}",
+						"shape": "Circle"
+					},
+					"info": {
+						"value": "{info}",
+						"state": "{infoState}"
+					},
+					"actions": [{
+						"type": "Navigation",
+						"enabled": "{= ${semantic}}",
+						"parameters": {
+							"semantic": "{semantic}",
+							"action": "{action}",
+							"startupParameter": "{startupparameters}",
+							"key": "{key}"
+						}
+					}]
+				}
+			}
+		}
+	},
+	"usefullLinks": {
+		"sap.app": {
+			"id": "sample.CardsLayout.model.list",
+			"type": "card",
+			"tags": {
+				"keywords": [
+					"Unit",
+					"Formatter",
+					"Card",
+					"Sample"
+				]
+			}
+		},
+		"sap.card": {
+			"type": "List",
+			"header": {
+				"title": "Useful links"
+			},
+			"content": {
+				"data": {
+					"json": [{
+
+					}]
+				},
+				"item": {
+					"title": {
+						"value": "{name}"
+					},
+					"icon": {
+						"src": "{icon}",
+						"shape": "Circle"
+					},
+					"info": {
+						"value": "{info}",
+						"state": "{infoState}"
+					},
+					"actions": [{
+						"type": "Navigation",
+						"enabled": "{= ${semantic}}",
+						"parameters": {
+							"semantic": "{semantic}",
+							"action": "{action}",
+							"startupParameter": "{startupparameters}",
+							"key": "{key}"
+						}
+					}]
+				}
+			}
+		}
+	},
+	"feedBackRequest": {
+		"sap.app": {
+			"id": "adaptivecard.embedded",
+			"type": "card",
+			"title": "Sample of an Adaptive Card with Form",
+			"subTitle": "Sample of an Adaptive Card with Form",
+			"applicationVersion": {
+				"version": "1.0.0"
+			},
+			"shortTitle": "A short title for this Card",
+			"info": "Additional information about this Card",
+			"description": "A long description for this Card",
+			"tags": {
+				"keywords": [
+					"Adaptive",
+					"Card",
+					"Form",
+					"Sample"
+				]
+			}
+		},
+		"sap.card": {
+			"header": {
+				"title": "Feedbacks",
+				"subTitle": "On Eclaim Applications",
+				"icon": {
+					"src": "sap-icon://form"
+				}
+			},
+			"type": "AdaptiveCard",
+			"content": {
+				"$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+				"type": "AdaptiveCard",
+				"version": "1.0",
+				"body": [{
+					"type": "Input.ChoiceSet",
+					"id": "SelectApplication",
+					"style": "compact",
+					"isRequired": true,
+					"label": "Select Application",
+					"isMultiSelect": false,
+					"value": "1",
+					"choices": [{
+						"value": "1",
+						"title": "Requestor Form"
+					}, {
+						"value": "2",
+						"title": "Task Inbox"
+					}, {
+						"value": "3",
+						"title": "PTT Detailed Report"
+					}, {
+						"value": "4",
+						"title": "Consolidated Report"
+					}]
+				}, {
+					"type": "Input.Date",
+					"label": "Issue Started From",
+					"isRequired": true,
+					"errorMessage": "Please enter a date",
+					"placeholder": "First time issue occured on",
+					"id": "issueDate",
+					"value": ""
+				}, {
+					"type": "Input.Text",
+					"id": "comment",
+					"placeholder": "Enter comment",
+					"maxLength": 500,
+					"isMultiline": true
+				}, {
+					"type": "Input.Toggle",
+					"isRequired": true,
+					"title": "I accept the terms and conditions",
+					"id": "Checked",
+					"wrap": true,
+					"value": "false",
+					"valueOn": "true",
+					"valueOff": "false"
+				}],
+				"actions": [
+
+					{
+						"type": "Action.Submit",
+						"title": "Submit"
+					}
+				]
+			}
+		}
+	},
+	"feedbackRequestList": {
+		"sap.app": {
+			"id": "card.explorer.table.card",
+			"type": "card",
+			"title": "Feedbacks",
+			"subTitle": "List",
+			"applicationVersion": {
+				"version": "1.0.0"
+			},
+			"tags": {
+				"keywords": [
+					"Table",
+					"Card",
+					"Sample"
+				]
+			}
+		},
+		"sap.ui": {
+			"technology": "UI5",
+			"icons": {
+				"icon": "sap-icon://table-view"
+			}
+		},
+		"sap.card": {
+			"type": "Table",
+			"data": {
+				"json": []
+			},
+			"header": {
+				"title": "Feebacks",
+				"subTitle": "List"
+			},
+			"content": {
+				"maxItems": 10,
+				"row": {
+					"columns": [{
+						"title": "Staff ID",
+						"value": "{stfNumber}",
+						"identifier": true
+					}, {
+						"title": "Issue Date",
+						"value": "{issueDate}"
+					}, {
+						"title": "Comments",
+						"value": "{remakrs}"
+					}]
+				}
+			}
+		}
+	},
+	"userProfile": {
+		"sap.app": {
+			"id": "sample.CardsLayout.model.list",
+			"type": "card"
+		},
+		"sap.card": {
+			"type": "Object",
+			"data": {
+				"json": {}
+			},
+			"header": {
+				"icon": {
+					"text": "PM",
+					"src": "{photo}"
+				},
+				"title": "{firstName} {lastName}",
+				"subTitle": "{position}",
+				"actions": []
+			},
+			"content": {
+				"groups": [{
+					"title": "Contact Details",
+					"items": [{
+						"label": "First Name",
+						"value": "{firstName}"
+					}, {
+						"label": "Last Name",
+						"value": "{lastName}"
+					}, {
+						"label": "Phone",
+						"value": "{phone}",
+						"tooltip": "{phoneTooltip}",
+						"actions": [{
+							"type": "Navigation",
+							"parameters": {
+								"url": "tel:{phone}"
+							}
+						}]
+					}, {
+						"label": "Email",
+						"value": "{email}",
+						"tooltip": "{emailTooltip}",
+						"actions": [{
+							"type": "Navigation",
+							"parameters": {
+								"url": "mailto:{email}"
+							}
+						}]
+					}, {
+						"label": "Agenda",
+						"value": "Book a meeting",
+						"tooltip": "{agendaTooltip}",
+						"actions": [{
+							"type": "Navigation",
+							"enabled": "{= ${agendaUrl}}",
+							"parameters": {
+								"url": "{agendaUrl}"
+							}
+						}]
+					}]
+				}, {
+					"title": "Company Details",
+					"items": [{
+						"label": "Company Name",
+						"value": "{company/name}"
+					}, {
+						"label": "Address",
+						"value": "{company/address}"
+					}, {
+						"label": "Email",
+						"value": "{company/email}",
+						"tooltip": "{company/emailTooltip}",
+						"actions": [{
+							"type": "Navigation",
+							"parameters": {
+								"url": "mailto:{company/email}?subject={company/emailSubject}"
+							}
+						}]
+					}, {
+						"label": "Website",
+						"value": "{company/website}",
+						"tooltip": "{company/websiteTooltip}",
+						"actions": [{
+							"type": "Navigation",
+							"parameters": {
+								"url": "{company/url}"
+							}
+						}]
+					}]
+				}, {
+					"title": "Organizational Details",
+					"items": [{
+						"label": "Direct Manager",
+						"value": "{manager/firstName} {manager/lastName}",
+						"icon": {
+							"src": "{manager/photo}"
+						}
+					}]
+				}],
+				"actions": []
+			}
+		}
+	},
+	"resultCalendar": {
+		"sap.app": {
+			"id": "card.explorer.simple.calendar.card",
+			"type": "card",
+			"title": "Sample of a List with Highlight",
+			"subTitle": "Sample of a Calendar with Highlight",
+			"applicationVersion": {
+				"version": "1.0.0"
+			},
+			"shortTitle": "A short title for this Card",
+			"info": "Additional information about this Card",
+			"description": "A long description for this Card",
+			"tags": {
+				"keywords": [
+					"Calendar",
+					"Highlight",
+					"Card",
+					"Sample"
+				]
+			}
+		},
+		"sap.card": {
+			"type": "Calendar",
+			"data": {
+				"json": {
+					"item": [],
+					"legendItem": []
+				}
+			},
+			"header": {
+				"title": "My calendar",
+				"subTitle": "Team Balkan",
+				"status": {
+					"text": {
+						"format": {
+							"translationKey": "i18n>CARD.COUNT_X_OF_Y",
+							"parts": [
+								"parameters>/visibleItems",
+								"parameters>/allItems"
+							]
+						}
+					}
+				}
+			},
+			"content": {
+				"date": "2022-12-21",
+				"maxItems": 5,
+				"maxLegendItems": 5,
+				"noItemsText": "You have nothing planned for this day",
+				"item": {
+					"template": {
+						"startDate": "{start}",
+						"endDate": "{end}",
+						"title": "{title}",
+						"text": "{text}",
+						"icon": {
+							"src": "{icon}",
+							"visible": true
+						},
+						"type": "{type}",
+						"actions": [{
+							"type": "Navigation",
+							"enabled": "{= ${url}}",
+							"parameters": {
+								"url": "{url}"
+							}
+						}]
+					},
+					"path": "/item"
+				},
+				"specialDate": {
+					"template": {
+						"startDate": "{start}",
+						"endDate": "{end}",
+						"type": "{type}"
+					},
+					"path": "/item"
+				},
+				"legendItem": {
+					"template": {
+						"category": "{category}",
+						"text": "{text}",
+						"type": "{type}"
+					},
+					"path": "/legendItem"
+				},
+				"moreItems": {
+					"actions": [{
+						"type": "Navigation",
+						"enabled": true,
+						"parameters": {
+							"url": "http://sap.com"
+						}
+					}]
+				}
+			}
+		}
+	},
+	"claimMonthBasedChart": {
+		"sap.app": {
+			"id": "card.explorer.line.card",
+			"type": "card",
+			"title": "Sample of a Line Chart",
+			"subTitle": "Sample of a Line Chart",
+			"applicationVersion": {
+				"version": "1.0.0"
+			},
+			"shortTitle": "A short title for this Card",
+			"info": "Additional information about this Card",
+			"description": "A long description for this Card",
+			"tags": {
+				"keywords": [
+					"Analytical",
+					"Card",
+					"Line",
+					"Sample"
+				]
+			}
+		},
+		"sap.ui": {
+			"technology": "UI5",
+			"icons": {
+				"icon": "sap-icon://line-chart"
+			}
+		},
+		"sap.card": {
+			"type": "Analytical",
+			"header": {
+				"type": "Numeric",
+				"title": "Eclaims",
+				"subTitle": "Submitted vs Approved"
+			},
+			"content": {
+				"chartType": "Line",
+				"chartProperties": {
+					"title": {
+						"text": "Line chart",
+						"visible": false,
+						"alignment": "left"
+					},
+					"legend": {
+						"visible": "{legend/visible}"
+					},
+					"legendGroup": {
+						"layout": {
+							"position": "{legend/position}",
+							"alignment": "{legend/alignment}"
+						}
+					},
+					"plotArea": {
+						"dataLabel": {
+							"visible": true
+						}
+					},
+					"categoryAxis": {
+						"title": {
+							"visible": false
+						}
+					},
+					"valueAxis": {
+						"title": {
+							"visible": false
+						}
+					}
+				},
+				"data": {
+					"json": {
+						"dimensions": {
+							"monthLabel": "Weeks"
+						},
+						"measures": {
+							"submittedLabel": "Submitted",
+							"approvedLabel": "Approved"
+						},
+						"legend": {
+							"visible": true,
+							"position": "bottom",
+							"alignment": "topLeft"
+						},
+						"list": []
+					},
+					"path": "/list"
+				},
+				"dimensions": [{
+					"name": "{dimensions/monthLabel}",
+					"value": "{monthYear}"
+				}],
+				"measures": [{
+					"name": "{measures/submittedLabel}",
+					"value": "{pptClaimCount}"
+				}, {
+					"name": "{measures/approvedLabel}",
+					"value": "{pttClaimCountApproved}"
+				}],
+				"feeds": [{
+					"uid": "valueAxis",
+					"type": "Measure",
+					"values": [
+						"{measures/submittedLabel}",
+						"{measures/approvedLabel}"
+					]
+				}, {
+					"uid": "categoryAxis",
+					"type": "Dimension",
+					"values": [
+						"{dimensions/monthLabel}"
+					]
+				}]
+			}
+		}
+	},
+	"uluBasedRequest": {
+		"sap.app": {
+			"id": "card.explorer.analytical.popover.card",
+			"type": "card",
+			"title": "Sample of a Stacked Column Chart with Popover",
+			"subTitle": "Sample of a Stacked Column Chart with Popover",
+			"applicationVersion": {
+				"version": "1.0.0"
+			},
+			"shortTitle": "A short title for this Card",
+			"info": "Additional information about this Card",
+			"description": "A long description for this Card",
+			"tags": {
+				"keywords": [
+					"Analytical",
+					"Card",
+					"Stacked Column",
+					"Sample"
+				]
+			}
+		},
+		"sap.ui": {
+			"technology": "UI5",
+			"icons": {
+				"icon": "sap-icon://full-stacked-column-chart"
+			}
+		},
+		"sap.card": {
+			"type": "Analytical",
+			"header": {
+				"title": "Ulu Based Request Details"
+			},
+			"content": {
+				"chartType": "StackedColumn",
+				"chartProperties": {
+					"legendGroup": {
+						"position": "bottom",
+						"alignment": "topLeft"
+					},
+					"plotArea": {
+						"dataLabel": {
+							"visible": false,
+							"showTotal": true
+						}
+					},
+					"categoryAxis": {
+						"title": {
+							"visible": false
+						}
+					},
+					"valueAxis": {
+						"title": {
+							"visible": false
+						}
+					},
+					"title": {
+						"visible": false
+					}
+				},
+				"data": {
+					"json": []
+				},
+				"popover": {
+					"active": true
+				},
+				"dimensions": [{
+					"name": "Weeks",
+					"value": "{Week}"
+				}],
+				"measures": [{
+						"name": "Revenue",
+						"value": "{Revenue}"
+					}, {
+						"name": "Cost",
+						"value": "{Cost}"
+					}, {
+						"name": "Cost1",
+						"value": "{Cost1}"
+					}, {
+						"name": "Cost2",
+						"value": "{Cost2}"
+					}
+
+				],
+				"feeds": [{
+					"type": "Dimension",
+					"uid": "categoryAxis",
+					"values": [
+						"Weeks"
+					]
+				}, {
+					"type": "Measure",
+					"uid": "valueAxis",
+					"values": [
+						"Revenue",
+						"Cost",
+						"Cost1",
+						"Cost2"
+					]
+				}]
+			}
+		}
+	},
+	"elligibleEclaims": {
+		"sap.app": {
+			"id": "card.explorer.table.grouping.card",
+			"type": "card",
+			"title": "",
+			"subTitle": "",
+			"applicationVersion": {
+				"version": "1.0.0"
+			},
+			"shortTitle": "A short title for this Card",
+			"info": "Additional information about this Card",
+			"description": "A long description for this Card",
+			"tags": {
+				"keywords": [
+					"Table",
+					"Card",
+					"Sample",
+					"Grouping"
+				]
+			}
+		},
+		"sap.ui": {
+			"technology": "UI5",
+			"icons": {
+				"icon": "sap-icon://table-view"
+			}
+		},
+		"sap.card": {
+			"type": "Table",
+			"data": {
+				"json": []
+			},
+			"header": {
+				"title": "List of Department Admin / Claim Assistant",
+				"subTitle": ""
+			},
+			"content": {
+				"row": {
+					"columns": [{
+						"title": "Role",
+						"value": "{roleName}",
+						"identifier": false
+					}, {
+						"title": "Logon ID",
+						"value": "{logonID}"
+					}, {
+						"title": "Name",
+						"value": "{name}"
+					}, {
+						"title": "ULU",
+						"value": "{uluText} ({uluCode})"
+					}, {
+						"title": "FDLU",
+						"value": "{fdluText} ({fdluCode})"
+					}]
+				},
+				"group": {
+					"title": "{fdluText} ({fdluCode})",
+					"order": {
+						"path": "fdluCode",
+						"dir": "ASC"
+					}
+				}
+			}
+		}
+	},
+	"openCustomWebApp": {
+		"sap.app": {
+			"id": "card.explorer.webpage.card",
+			"type": "card",
+			"title": "Sample of a WebPage Card",
+			"subTitle": "Sample of a WebPage Card",
+			"applicationVersion": {
+				"version": "1.0.0"
+			},
+			"shortTitle": "A short title for this Card",
+			"info": "Additional information about this Card",
+			"description": "A long description for this Card",
+			"tags": {
+				"keywords": [
+					"WebPage",
+					"Card",
+					"Sample"
+				]
+			}
+		},
+		"sap.ui": {
+			"technology": "UI5"
+		},
+		"sap.card": {
+			"type": "WebPage",
+			"configuration": {
+				"parameters": {
+					"minHeight": {
+						"label": "Minimum Content Height",
+						"description": "Minimum height of the content",
+						"type": "string",
+						"value": "25rem"
+					}
+				}
+			},
+			"header": {
+				"title": "OpenUI5 Events",
+				"icon": {
+					"src": "sap-icon://desktop-mobile"
+				}
+			},
+			"content": {
+				"src": "https://myinbox-j2fq972k5h.dispatcher.ap1.hana.ondemand.com/index.html?navTo=default",
+				"sandbox": "allow-scripts allow-popups allow-downloads",
+				"minHeight": "{parameters>/minHeight/value}"
+			}
+		}
+
+	}
+}

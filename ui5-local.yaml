@@ -1,0 +1,55 @@
+specVersion: "3.1"
+metadata:
+  name: nus.edu.eclaims.dashboard
+type: application
+framework:
+  name: SAPUI5
+  version: 1.79.0
+  libraries:
+    - name: sap.ui.layout
+    - name: sap.ui.core
+    - name: sap.m
+    - name: sap.f
+    - name: sap.ui.comp
+    - name: sap.ui.generic.app
+    - name: sap.ui.table
+    - name: sap.ushell
+    - name: themelib_sap_bluecrystal
+    - name: themelib_sap_fiori_3
+server:
+  customMiddleware:
+    - name: fiori-tools-proxy
+      afterMiddleware: compression
+      configuration:
+        ignoreCertError: false
+        backend:
+          - path: /sap
+            url: https://national-university-of-singapore-nus-ariba-dev-px55m7l576956a4c.cfapps.eu10-004.hana.ondemand.com
+            destination: nusbtputil
+          - path: /tokenauthorize
+            destination: nusbtputil
+            url: https://national-university-of-singapore-nus-ariba-dev-px55m7l576956a4c.cfapps.eu10-004.hana.ondemand.com
+            pathPrefix: /nusbtpbl/tokenauthorize
+          - path: /odata
+            destination: nusbtputil
+            url: https://national-university-of-singapore-nus-ariba-dev-px55m7l576956a4c.cfapps.eu10-004.hana.ondemand.com
+            pathPrefix: /nusbtpbl/odata
+          - path: /rest
+            destination: nusbtputil
+            url: https://national-university-of-singapore-nus-ariba-dev-px55m7l576956a4c.cfapps.eu10-004.hana.ondemand.com
+            pathPrefix: /nusbtpbl/rest
+          - path: /IASUserScim
+            destination: IDP_USER_SCIM
+            url: ""
+            pathPrefix: /
+    - name: fiori-tools-appreload
+      afterMiddleware: compression
+      configuration:
+        port: 35729
+        path: webapp
+        delay: 300
+    - name: fiori-tools-preview
+      afterMiddleware: fiori-tools-appreload
+      configuration:
+        component: nus.edu.eclaims.dashboard
+        ui5Theme: sap_fiori_3

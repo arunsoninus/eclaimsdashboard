@@ -1,0 +1,16 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+	<ResponsivePopover id="delegationDelimitPopover" title="Change Validity" class="sapUiContentPadding" placement="Right">
+		<beginButton>
+			<Button text="Submit" press="handleSubmitDelegationRequest"/>
+		</beginButton>
+		<endButton>
+			<Button text="Cancel" press="handleCloseDelegationRequest"/>
+		</endButton>
+		<content>
+			<Label text="Change Valid To Date :" labelFor="dbDelimitTo"/>
+			<DatePicker displayFormat="yyyy-MM-dd" id="dbDelimitTo" valueFormat="yyyy-MM-dd"/>
+			
+			
+		</content>
+	</ResponsivePopover>
+</core:FragmentDefinition>

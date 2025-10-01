@@ -1,0 +1,25 @@
+/* Enter your custom styles here */
+.pageBackground{
+    /*background-color: #0000005c!important;*/
+    background-color: #0076ff26!important;
+}
+.sapFCardObjectGroup .sapFCardObjectItemTitle {
+    font-weight: bolder!important;
+}
+.sapFCardObjectGroup>.sapFCardObjectItemLabel {
+    font-weight: bolder!important;
+}
+
+.sapFCardTitle {
+    font-weight: bolder!important;
+}
+
+.sapMLnk {
+	color: #002dc3!important;
+	font-weight:bolder;
+}
+
+.sapMColumnHeader .sapMText {
+    font-weight: bolder!important;
+    font-size: .875rem;
+}
