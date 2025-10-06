@@ -51,7 +51,8 @@ sap.ui.define([
 		_amendHeaders: function (component) {
 			var oHeaders = {
 				"Content-Type": "application/json",
-				"Accept": "application/json"
+				"Accept": "application/json",
+				"X-User-Id":"PTT_CA1"
 			};
 			return oHeaders;
 		}

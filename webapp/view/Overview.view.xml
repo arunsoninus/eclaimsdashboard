@@ -37,7 +37,7 @@
 									<f:GridContainerItemLayoutData rows="4" columns="4"/>
 								</f:layoutData>
 							</f:Card>
-								<f:Card visible="{CardModel>/visible/claimRequestOverview}">
+							<f:Card visible="{CardModel>/visible/claimRequestOverview}">
 								<f:header>
 									<card:Header title="{CardModel>/claimRequestOverview/sap.card/header/title}"
 										subtitle="{CardModel>/claimRequestOverview/sap.card/header/subTitle}"/>
@@ -93,7 +93,6 @@
 									<f:GridContainerItemLayoutData rows="4" columns="4"/>
 								</f:layoutData>
 							</f:Card>
-							
 							<f:Card visible="{CardModel>/visible/quickLinks}">
 								<f:header>
 									<card:Header title="{CardModel>/quickLinks/sap.card/header/title}" subtitle="{CardModel>/quickLinks/sap.card/header/subTitle}"/>
@@ -159,8 +158,11 @@
 												<Column minScreenWidth="Tablet" demandPopin="true">
 													<Text text="Delegate For Staff"/>
 												</Column>
+												<!--<Column minScreenWidth="Tablet" demandPopin="true">-->
+												<!--	<Text text="Process Type"/>-->
+												<!--</Column>-->
 												<Column minScreenWidth="Tablet" demandPopin="true">
-													<Text text="Process Type"/>
+													<Text text="Process Code"/>
 												</Column>
 												<Column minScreenWidth="Tablet" demandPopin="true">
 													<Text text="Valid From"/>
@@ -180,14 +182,15 @@
 															<Text text="{CardModel>DELEGATED_TO} ({CardModel>DELEGATED_TO_NID})"/>
 														</VBox>
 														<VBox>
-							<Text text="{CardModel>DELEGATED_FROM_NAME}"/>
-							<Text text="{CardModel>DELEGATED_FROM} ({CardModel>DELEGATED_FROM_NID})"/>
-						</VBox>
-						<Text text="{CardModel>PROCESS_TYPE_DESC}"/>
-						<Text
-							text="{ path: 'CardModel>VALID_FROM', type: 'sap.ui.model.type.Date', formatOptions: { source: { pattern: 'yyyy-MM-ddTHH:mm:ss.000+00:00' }, pattern: 'dd.MM.yyyy' } }"/>
-						<Text
-							text="{ path: 'CardModel>VALID_TO', type: 'sap.ui.model.type.Date', formatOptions: { source: { pattern: 'yyyy-MM-ddTHH:mm:ss.000+00:00' }, pattern: 'dd.MM.yyyy' } }"/>
+															<Text text="{CardModel>DELEGATED_FROM_NAME}"/>
+															<Text text="{CardModel>DELEGATED_FROM} ({CardModel>DELEGATED_FROM_NID})"/>
+														</VBox>
+														<!--<Text text="{CardModel>PROCESS_TYPE_DESC}"/>-->
+														<Text text="{CardModel>PROCESS_CODE_DESC}"/>
+														<Text
+															text="{ path: 'CardModel>VALID_FROM', type: 'sap.ui.model.type.Date', formatOptions: { source: { pattern: 'yyyy-MM-ddTHH:mm:ss.000+00:00' }, pattern: 'dd.MM.yyyy' } }"/>
+														<Text
+															text="{ path: 'CardModel>VALID_TO', type: 'sap.ui.model.type.Date', formatOptions: { source: { pattern: 'yyyy-MM-ddTHH:mm:ss.000+00:00' }, pattern: 'dd.MM.yyyy' } }"/>
 														<!--<ObjectIdentifier title="{CardModel>DELEGATED_FROM}" text="{CardModel>DELEGATED_FROM_NID}"/>-->
 														<!--<ObjectIdentifier title="{CardModel>PROCESS_TYPE}" text="{CardModel>process_TYPE_DESC}"/>-->
 														<!--<Text text="{CardModel>process_TYPE_DESC}"/>-->
